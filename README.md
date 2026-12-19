@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/u-geanvitor1-cat-s-out-of-office-aa7fccc5/madinzgod/cat-out-of-office-aa7fccc5/rank.svg)](https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-geanvitor1-cat-s-out-of-office-aa7fccc5)
 [![reward](https://make.fun/badge/u-geanvitor1-cat-s-out-of-office-aa7fccc5/madinzgod/cat-out-of-office-aa7fccc5/reward.svg)](https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5?utm_source=github&utm_medium=readme&utm_campaign=u-geanvitor1-cat-s-out-of-office-aa7fccc5)
 
-A cat's out-of-office auto-reply for its vacationing human: the cat is in
-charge, your email was sat on and filed under the rug, and urgent items get
-knocked off the desk and promoted to floor. Written for the make.fun "Cat's Out-of-Office" bounty:
+A cat's out-of-office auto-reply for its vacationing human, in the cat's own
+voice: email sat on, approved by nobody, filed under the rug, urgent items
+promoted to the floor. Inbox zero. Written for the make.fun "Cat's Out-of-Office" bounty:
 https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5
 
 ## Run it

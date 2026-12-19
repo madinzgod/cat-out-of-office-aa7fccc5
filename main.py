@@ -1,9 +1,9 @@
 import os
 
 LINE = (
-    "Out of office: my human's on vacation and left the cat in charge. "
-    "Your email was sat on, approved by nobody, and filed under the rug; "
-    "urgent items get knocked off the desk and promoted to floor."
+    "Auto-reply: my human's on vacation, so the cat's in charge. I sat on "
+    "your email, approved it by nobody, filed it under the rug, and "
+    "promoted urgent items off the desk to the floor. Inbox zero."
 )
 
 
