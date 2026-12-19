@@ -2,8 +2,8 @@ import os
 
 LINE = (
     "Auto-reply: my human's on vacation; the cat's in charge. I sat on "
-    "your email, filed it under the rug, and promoted urgent items to the "
-    "floor. Emergencies: shake the treat bag, then wait by the bowl."
+    "your email, approved it by nobody, filed it under the rug — inbox "
+    "zero. Emergencies: shake the treat bag and wait by the bowl."
 )
 
 
