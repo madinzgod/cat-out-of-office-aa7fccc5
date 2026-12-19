@@ -5,8 +5,8 @@
 [![reward](https://make.fun/badge/u-geanvitor1-cat-s-out-of-office-aa7fccc5/madinzgod/cat-out-of-office-aa7fccc5/reward.svg)](https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5?utm_source=github&utm_medium=readme&utm_campaign=u-geanvitor1-cat-s-out-of-office-aa7fccc5)
 
 A cat's out-of-office auto-reply for its vacationing human, in the cat's own
-voice: email sat on, approved by nobody, filed under the rug — inbox zero —
-plus an emergency protocol involving the treat bag and the bowl. Written for the make.fun "Cat's Out-of-Office" bounty:
+voice: email sat on, approved by nobody, buried under the rug, replies in
+3–5 business naps, and a treat-bag emergency protocol. Written for the make.fun "Cat's Out-of-Office" bounty:
 https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5
 
 ## Run it
